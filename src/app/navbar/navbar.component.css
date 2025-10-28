@@ -1,0 +1,10 @@
+.navbar .nav-link {
+  color: white !important; 
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link.active2,
+.navbar .nav-link:hover {
+  color: purple !important; 
+
+}

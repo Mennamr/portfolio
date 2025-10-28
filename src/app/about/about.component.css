@@ -1,0 +1,6 @@
+.custom-btn:hover {
+  background-color: var(--bs-info); 
+  color: white !important;
+  border-color: var(--bs-info);
+  transition: all 0.3s ease;
+}

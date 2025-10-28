@@ -1,0 +1,36 @@
+<div class="d-flex justify-content-center align-items-center bg-light p-1 pb-5" style="min-height: calc(100vh - 80px); padding: 40px 0; box-sizing: border-box;">
+  <div
+    class="container shadow m-1 pt-2 pb-3 rounded-2 "
+    style="max-width: 600px; width: 90%"
+  >
+    <h1 class="display-5 text-center">Contact Me</h1>
+    <form class="row g-3 justify-content-center p-3 d-flex flex-column align-items-center">
+      <div class="col-md-6">
+        <label for="inputName" class="form-label">Name</label>
+        <input type="text" class="form-control" id="inputName" />
+      </div>
+      <div class="col-md-6">
+        <label for="inputEmail" class="form-label">Email</label>
+        <input type="email" class="form-control" id="inputEmail" />
+      </div>
+      <div class="col-md-6">
+        <label for="inputContactReason" class="form-label"
+          >Reason for contact</label
+        >
+        <select id="inputContactReason" class="form-select">
+          <option selected>Choose...</option>
+          <option>Work</option>
+          <option>Feedback</option>
+        </select>
+      </div>
+      <div class="mb-3 col-md-6 pb-0">
+        <label for="inputMessage" class="form-label">Enter your message</label>
+        <textarea class="form-control" id="inputMessage" rows="3"></textarea>
+      </div>
+
+      <div class="col-12 text-center" >
+        <button type="submit" class="btn btn-info text-white">Send</button>
+      </div>
+    </form>
+  </div>
+</div>

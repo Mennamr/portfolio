@@ -1,0 +1,6 @@
+.project-card{
+    width: 288px;
+    height: 300px; 
+    display: flex;
+    flex-direction: column;
+}
